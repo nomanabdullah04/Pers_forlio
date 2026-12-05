@@ -91,6 +91,7 @@ export default function ProjectsShowcase() {
   const featuredCategories = [
     'All',
     'Full-Stack Web',
+    'Agentic AI & RAG',
     'AI & Deep Learning',
     'MLOps & Data',
     'Database & Systems',
@@ -149,7 +150,7 @@ export default function ProjectsShowcase() {
             Engineered Works & <span className="text-gradient">GitHub Ecosystem</span>
           </h2>
           <p className="text-slate-400 max-w-2xl text-sm sm:text-base">
-            Exploring 29 public repositories across deep learning transformers, Next.js 16 campus platforms, reproducible MLOps, and algorithmic C++ problem solving.
+            Exploring open-source works across Agentic AI (LangChain, LangGraph, MCP, RAG), deep learning transformers, Next.js &amp; Django campus platforms, reproducible MLOps, and algorithmic C++ problem solving.
           </p>
 
           {/* View Mode Toggle */}
@@ -166,7 +167,7 @@ export default function ProjectsShowcase() {
               }`}
             >
               <Sparkles className="w-4 h-4 text-amber-400" />
-              <span>Flagship Spotlight ({featuredProjects.length})</span>
+              <span>Flagship Spotlight</span>
             </button>
             <button
               onClick={() => {
@@ -180,7 +181,7 @@ export default function ProjectsShowcase() {
               }`}
             >
               <Github className="w-4 h-4 text-orange-400" />
-              <span>All 29 GitHub Repositories</span>
+              <span>GitHub Repositories</span>
               <span className="px-1.5 py-0.5 rounded-full text-[10px] bg-orange-950 text-orange-300 border border-orange-500/40">
                 LIVE
               </span>
@@ -195,8 +196,8 @@ export default function ProjectsShowcase() {
                 type="text"
                 placeholder={
                   viewMode === 'featured'
-                    ? "Search projects by technology (e.g. Next.js, PyTorch, Transformers, MLOps)..."
-                    : "Search all 29 repositories (e.g. CoU-DineX, LSTM, SQL, Docker, Codeforces)..."
+                    ? "Search projects by technology (e.g. LangGraph, MCP, Next.js, PyTorch, Transformers)..."
+                    : "Search GitHub repositories (e.g. CoU-DineX, CoU_Find_Your_Seat, LangGraph, MCP, LSTM, SQL)..."
                 }
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -335,15 +336,15 @@ export default function ProjectsShowcase() {
           </div>
         )}
 
-        {/* View Mode 2: ALL 29 GITHUB REPOSITORIES BROWSER */}
+        {/* View Mode 2: GITHUB REPOSITORIES BROWSER */}
         {viewMode === 'all-repos' && (
           <div className="space-y-6">
             <div className="flex items-center justify-between px-2 text-xs font-mono text-slate-400">
               <span className="flex items-center gap-2">
                 <Github className="w-4 h-4 text-purple-400" />
-                <span>Showing {filteredRepos.length} of {allGithubRepositories.length} repositories from <a href="https://github.com/nomanabdullah04" target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline">github.com/nomanabdullah04</a></span>
+                <span>Synced repositories from <a href="https://github.com/nomanabdullah04?tab=repositories" target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline">github.com/nomanabdullah04</a></span>
               </span>
-              <span className="hidden sm:inline-block text-slate-500">Live API Sync</span>
+              <span className="hidden sm:inline-block text-slate-500">GitHub Portfolio Sync</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -451,7 +452,7 @@ export default function ProjectsShowcase() {
             className="btn-primary inline-flex items-center gap-2 text-sm font-mono"
           >
             <Github className="w-4 h-4" />
-            <span>Explore All 29 Repositories on GitHub Profile</span>
+            <span>Explore Repositories on GitHub Profile</span>
             <ExternalLink className="w-3.5 h-3.5" />
           </a>
         </div>

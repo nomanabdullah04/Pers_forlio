@@ -10,10 +10,6 @@ import {
   Image as ImageIcon
 } from 'lucide-react';
 
-// ============================================================
-// 📸 GALLERY IMAGES CONFIGURATION
-// Add your images here! Put your photos in /public/slider/
-// ============================================================
 const galleryImages = [
   {
     src: '/slider/1.jpg',
@@ -28,27 +24,27 @@ const galleryImages = [
   {
     src: '/slider/3.jpg',
     caption: 'Moment 3',
-    description: 'Add your description here'
+    description: 'Comming soon...'
   },
   {
     src: '/slider/4.jpg',
     caption: 'Moment 4',
-    description: 'Add your description here'
+    description: 'Comming soon...'
   },
   {
     src: '/slider/5.jpg',
     caption: 'Moment 5',
-    description: 'Add your description here'
+    description: 'Comming soon...'
   },
   {
     src: '/slider/6.jpg',
     caption: 'Moment 6',
-    description: 'Add your description here'
+    description: 'Comming soon...'
   },
   {
     src: '/slider/7.jpg',
     caption: 'Moment 7',
-    description: 'Add your description here'
+    description: 'Comming soon...'
   },
 ];
 

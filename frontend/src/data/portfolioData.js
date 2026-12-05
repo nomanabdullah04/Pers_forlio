@@ -1,16 +1,17 @@
 export const personalInfo = {
   name: "ABDULLAH AL NOMAN",
   preferredName: "Noman",
-  title: "AI & Deep Learning Architect | Full-Stack Web Developer | MLOps Engineer",
+  title: "AI, Agentic Systems & Deep Learning Architect | Full-Stack Web Developer | MLOps Engineer",
   taglines: [
-    "AI & Deep Learning Architect",
-    "Next.js & React Full-Stack Developer",
+    "Agentic AI, LangChain, LangGraph & MCP Developer",
+    "AI & Deep Learning Architect (Transformers, Attention, RNN/LSTM)",
+    "Creator of CoU DineX, CoU Find Your Seat & CampusNexus",
+    "Next.js 16, React & Django Full-Stack Developer",
     "MLOps Pipeline Engineer (MLflow, DVC, BentoML, Docker)",
-    "Creator of CoU DineX & CampusNexus",
     "Competitive Programmer in C++ (Codeforces)"
   ],
   bioQuote: "My style is not just about what I wear, it's about how I live.",
-  about: "I am Abdullah Al Noman, an AI/ML Specialist and Full-Stack Software Engineer with an academic background in Computer Science and Engineering from Comilla University (CoU). Passionate about turning complex real-world challenges into intuitive, high-performance web and AI applications, my GitHub ecosystem spans 29 public repositories covering deep neural network architectures (Transformers, Attention mechanisms, Bidirectional RNN, LSTM, ANN), modern university operating platforms (CoU DineX, CampusNexus), MLOps orchestration (MLflow, DVC, BentoML, Docker), relational database systems (PostgreSQL, MySQL), and algorithmic problem solving in C++.",
+  about: "I am Abdullah Al Noman, an AI/ML Specialist, Agentic Systems Engineer, and Full-Stack Software Developer with an academic background in Computer Science and Engineering from Comilla University (CoU). Passionate about turning complex real-world challenges into intuitive, high-performance web and AI applications, my GitHub ecosystem spans Agentic AI & RAG workflows (LangChain, LangGraph, MCP Servers, Multi-Agent Supervisors, FAISS, Tavily, Groq/Ollama), deep neural architectures (Transformers, Attention mechanisms, Bidirectional RNN, LSTM, ANN), live university platforms (CoU DineX, CoU Find Your Seat, CampusNexus), MLOps orchestration (MLflow, DVC, BentoML, Docker), relational databases (PostgreSQL, MySQL), and algorithmic problem solving in C++.",
   location: "Dhaka / Cumilla, Bangladesh (Open to Global Remote)",
   email: "abdullahcse.cou14@gmail.com",
   phone: "+880 1307-886773",
@@ -21,13 +22,13 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/abdullah-al-noman-0540402a8",
   instagram: "https://www.instagram.com/nom_an041?igsh=YXE1eDlmajdpZWJj",
   codeforces: "https://codeforces.com/profile/nomanabdullah04",
-  portfolioUrl: "https://nabdullah.vercel.app/",
+  portfolioUrl: "https://pers-forlio.vercel.app/",
   avatar: "https://avatars.githubusercontent.com/u/170800597?v=4",
   gmailComposeUrl: "https://mail.google.com/mail/?view=cm&fs=1&to=abdullahcse.cou14@gmail.com&su=Inquiry%20from%20Portfolio",
   stats: [
-    { label: "Public Repositories", value: "29 Repos", icon: "FolderGit2" },
-    { label: "AI & Neural Pipelines", value: "14+", icon: "Brain" },
-    { label: "Full-Stack Web Systems", value: "5+", icon: "Layers" },
+    { label: "GitHub Ecosystem", value: "Open Source", icon: "FolderGit2" },
+    { label: "Agentic AI & Deep Learning", value: "LLM & Neural", icon: "Brain" },
+    { label: "Live Web Systems", value: "Vercel & Cloud", icon: "Layers" },
     { label: "Problem Solving & C++", value: "Codeforces", icon: "Zap" }
   ]
 };
@@ -35,25 +36,25 @@ export const personalInfo = {
 export const skillCategories = [
   {
     id: "ai-ml",
-    title: "AI & Deep Learning",
-    description: "Transformer models, Self-Attention, Seq2Seq, Bidirectional RNN, LSTM/GRU, ANN, and NLP pipelines",
+    title: "Agentic AI, LLMs & Deep Learning",
+    description: "LangChain, LangGraph multi-agent orchestration, MCP servers, RAG pipelines, Transformer Self-Attention, Seq2Seq, Bidirectional RNN, LSTM/GRU, and NLP",
     accent: "from-cyan-500/20 to-blue-500/20",
     borderAccent: "group-hover:border-cyan-400/50",
     glowColor: "#64FFDA",
-    badge: "TENSOR CORE",
+    badge: "TENSOR & AGENT CORE",
     skills: [
-      { name: "Python", level: 96, icon: "Code2", tier: "Master", tags: ["NumPy", "OOP", "Async", "Algorithms"] },
+      { name: "LangChain, LangGraph & MCP", level: 94, icon: "Sparkles", tier: "Expert", tags: ["LCEL", "Multi-Agent", "Supervisor", "MCP Server", "Groq / Ollama"] },
+      { name: "RAG & Vector Databases", level: 92, icon: "Database", tier: "Expert", tags: ["FAISS", "Embeddings", "HuggingFace", "PDF QA", "Tavily Search"] },
       { name: "Deep Learning (PyTorch & TF)", level: 94, icon: "BrainCircuit", tier: "Expert", tags: ["ANN", "CNN", "RNN", "LSTM/GRU", "CUDA"] },
       { name: "Transformers & Attention", level: 92, icon: "Sparkles", tier: "Expert", tags: ["Self-Attention", "Multi-Head", "Seq2Seq", "Encoder-Decoder"] },
-      { name: "Generative AI & LLMs", level: 89, icon: "Sparkles", tier: "Advanced", tags: ["Prompt Engineering", "Fine-Tuning", "PEFT/LoRA", "HuggingFace"] },
-      { name: "Natural Language Processing (NLP)", level: 91, icon: "Sparkles", tier: "Expert", tags: ["Tokenization", "TF-IDF", "NLTK", "Word2Vec"] },
-      { name: "Scikit-Learn & ML Algorithms", level: 93, icon: "Cpu", tier: "Master", tags: ["SVM", "Random Forests", "Ensembles", "PCA"] }
+      { name: "Python", level: 96, icon: "Code2", tier: "Master", tags: ["NumPy", "Pandas", "Streamlit", "UV", "Async"] },
+      { name: "NLP & Scikit-Learn ML", level: 93, icon: "Cpu", tier: "Master", tags: ["NLTK", "TF-IDF", "SVM", "Random Forests", "Ensembles"] }
     ]
   },
   {
     id: "mlops",
     title: "MLOps & Cloud DevOps",
-    description: "Automated experiment tracking, dataset version control, microservice serving, containerization, and reproducible pipelines",
+    description: "Automated experiment tracking, dataset version control, microservice serving, containerization, and reproducible AI pipelines",
     accent: "from-purple-500/20 to-pink-500/20",
     borderAccent: "group-hover:border-purple-400/50",
     glowColor: "#A855F7",
@@ -63,24 +64,25 @@ export const skillCategories = [
       { name: "DVC (Data Version Control)", level: 90, icon: "GitBranch", tier: "Expert", tags: ["Data Pipelines", "Remote Storage", "Reproducibility"] },
       { name: "BentoML Model Serving", level: 86, icon: "Boxes", tier: "Advanced", tags: ["Containerization", "Microservices", "REST Inference"] },
       { name: "Docker & Containerization", level: 88, icon: "Box", tier: "Advanced", tags: ["Dockerfile", "Compose", "Multi-stage Builds"] },
-      { name: "Git & GitHub Automation", level: 96, icon: "GitFork", tier: "Master", tags: ["29+ Repos", "Branching", "CI/CD", "Open-Source"] },
-      { name: "Pandas & Data Wrangling", level: 93, icon: "Database", tier: "Master", tags: ["Feature Scaling", "Imputation", "EDA"] }
+      { name: "Git, GitHub & UV Tooling", level: 96, icon: "GitFork", tier: "Master", tags: ["Open-Source", "Branching", "CI/CD", "UV Package Manager"] },
+      { name: "Pandas & Data Wrangling", level: 93, icon: "Database", tier: "Master", tags: ["OpenPyXL", "Feature Scaling", "Imputation", "EDA"] }
     ]
   },
   {
     id: "fullstack",
     title: "Full-Stack Web Development",
-    description: "Next.js 16 full-stack apps, React & Vite interfaces, TypeScript, TailwindCSS, Prisma ORM, and Django REST APIs",
+    description: "Next.js 16 full-stack apps, React & Vite interfaces, Django 5 REST APIs, TypeScript, TailwindCSS, Prisma ORM, and Streamlit AI apps",
     accent: "from-blue-500/20 to-cyan-500/20",
     borderAccent: "group-hover:border-blue-400/50",
     glowColor: "#00D2FF",
     badge: "MODERN ARCHITECTURE",
     skills: [
-      { name: "Next.js 16 & React", level: 93, icon: "Atom", tier: "Master", tags: ["App Router", "SSR/SSG", "Server Actions", "Vite"] },
+      { name: "Next.js 16 & React", level: 93, icon: "Atom", tier: "Master", tags: ["App Router", "SSR/SSG", "Server Actions", "Vite", "react-i18next"] },
       { name: "TypeScript & JavaScript (ES6+)", level: 92, icon: "Code2", tier: "Expert", tags: ["Type Safety", "Async/Await", "DOM", "State"] },
-      { name: "TailwindCSS & Modern UI", level: 95, icon: "Palette", tier: "Master", tags: ["Glassmorphism", "Responsive Grid", "Keyframe Animations"] },
-      { name: "Prisma ORM & PostgreSQL (Neon)", level: 89, icon: "Database", tier: "Advanced", tags: ["Schema Modeling", "Migrations", "Neon Cloud"] },
-      { name: "Node.js & Django REST", level: 87, icon: "Server", tier: "Advanced", tags: ["REST APIs", "JWT Auth", "Middleware", "Endpoints"] }
+      { name: "Django 5 & Node.js APIs", level: 89, icon: "Server", tier: "Expert", tags: ["Django REST", "SimpleJWT", "REST APIs", "Middleware"] },
+      { name: "TailwindCSS & Modern UI", level: 95, icon: "Palette", tier: "Master", tags: ["Glassmorphism", "Responsive Grid", "Bilingual UI"] },
+      { name: "Prisma ORM & PostgreSQL (Neon)", level: 90, icon: "Database", tier: "Expert", tags: ["Schema Modeling", "Migrations", "Neon Cloud", "SQLite"] },
+      { name: "Streamlit AI Web Interfaces", level: 92, icon: "Terminal", tier: "Expert", tags: ["Streaming Chat", "SQL Agents", "RAG UI"] }
     ]
   },
   {
@@ -93,9 +95,9 @@ export const skillCategories = [
     badge: "CYBER & ALGORITHMS",
     skills: [
       { name: "C++ & Competitive Programming", level: 91, icon: "Cpu", tier: "Expert", tags: ["Codeforces", "Data Structures", "Graph Theory", "DP"] },
-      { name: "Advanced SQL & Database Design", level: 90, icon: "Database", tier: "Expert", tags: ["Indexing", "Query Optimization", "Joins", "Normalization"] },
+      { name: "Advanced SQL & Database Design", level: 90, icon: "Database", tier: "Expert", tags: ["Indexing", "Query Optimization", "Joins", "LangChain SQL Toolkit"] },
       { name: "Network Security & Sockets", level: 85, icon: "Lock", tier: "Advanced", tags: ["Sockets", "Threat Auditing", "Port Scanners"] },
-      { name: "Vercel & Cloud Hosting", level: 94, icon: "Cloud", tier: "Master", tags: ["Live Apps", "Edge Functions", "Zero-Config Deploy"] },
+      { name: "Vercel & Cloud Hosting", level: 95, icon: "Cloud", tier: "Master", tags: ["Live Production Apps", "Edge Functions", "Zero-Config Deploy"] },
       { name: "Linux & Shell Scripting", level: 88, icon: "Terminal", tier: "Advanced", tags: ["Bash", "Environment Config", "Process Management"] }
     ]
   }
@@ -107,14 +109,98 @@ export const featuredProjects = [
     title: "CoU DineX - Smart Campus Dining & Logistics OS",
     category: "Full-Stack Web",
     badge: "Flagship Campus System",
-    summary: "The official smart dining, food ordering, and campus logistics operating system engineered specifically for Comilla University (CoU).",
+    summary: "The official smart dining, food ordering, and campus logistics operating system engineered specifically for Comilla University (CoU), live on Vercel.",
     description: "CoU DineX is an enterprise-grade university operating system serving students, faculty, cafeteria staff, delivery couriers, and administrators. Built with Next.js 16, TypeScript, TailwindCSS, PostgreSQL (Neon), and Prisma. Features include official student admission database verification, multi-channel campus ordering (Cafeteria Pickup with 4-digit OTP, Table QR Dining, Hall Delivery across residential halls, and Department Delivery), real-time Kitchen Display System (KDS) with audio chime alerts, campus delivery fleet management with zero privacy leakage GPS tracking, Campus Food Radar, Group Ordering with bill splitting, and an 18-section Admin Command Center.",
     image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
-    tags: ["Next.js 16", "TypeScript", "PostgreSQL", "Prisma ORM", "TailwindCSS", "KDS", "Logistics"],
-    liveUrl: "https://github.com/nomanabdullah04/CoU-DineX",
+    tags: ["Next.js 16", "TypeScript", "PostgreSQL", "Prisma ORM", "TailwindCSS", "KDS", "Vercel"],
+    liveUrl: "https://co-u-dine-x.vercel.app",
     githubUrl: "https://github.com/nomanabdullah04/CoU-DineX",
     featured: true,
-    metrics: "18-section admin command center, live KDS & campus logistics"
+    metrics: "Live on Vercel · 18-section admin center & real-time KDS"
+  },
+  {
+    id: "cou-find-your-seat",
+    title: "CoU Find Your Seat - Admission Seat Finder",
+    category: "Full-Stack Web",
+    badge: "Live Campus Utility",
+    summary: "Bilingual (Bangla + English) mobile-first web platform built for Comilla University admission test candidates to locate exam centers, rooms, and seats.",
+    description: "Engineered with Django 5 + Django REST Framework + SimpleJWT backend and React (Vite) + Tailwind CSS + react-i18next frontend, backed by Pandas and OpenPyXL for Excel seat plan validation. Allows admission candidates to instantly find their exam center, building, room, seat number, exam schedules, and direct Google Maps route navigation.",
+    image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80",
+    tags: ["React.js", "Django REST", "TailwindCSS", "i18n (BN/EN)", "Pandas", "Vercel"],
+    liveUrl: "https://co-u-find-your-seat.vercel.app",
+    githubUrl: "https://github.com/nomanabdullah04/CoU_Find_Your_Seat",
+    featured: true,
+    metrics: "Live on Vercel · Bilingual Bangla & English Seat Plan Engine"
+  },
+  {
+    id: "bangla-text-summarizer",
+    title: "End-to-End Bangla YouTube & Web Portal Summarizer",
+    category: "Agentic AI & RAG",
+    badge: "Bangla GenAI App",
+    summary: "Streamlit AI application that extracts transcripts from YouTube videos or web portals and generates structured Bangla summaries using Groq LLMs & Map-Reduce.",
+    description: "Built with LangChain, Groq LLM inference, YouTube transcript extraction (preferring Bangla or English captions with translatable fallback), and WebBaseLoader + BeautifulSoup web scraping. Long videos and portal articles are chunked and summarized through a map-reduce chain directly in natural Bangla.",
+    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80",
+    tags: ["Python", "LangChain", "Groq LLM", "Streamlit", "Map-Reduce", "Bangla NLP"],
+    liveUrl: "https://github.com/nomanabdullah04/End-To-End-Text-Summarize-In-Bangla-form-YOUTUBE-OR-PORTAL",
+    githubUrl: "https://github.com/nomanabdullah04/End-To-End-Text-Summarize-In-Bangla-form-YOUTUBE-OR-PORTAL",
+    featured: true,
+    metrics: "Map-reduce YouTube & Web Portal summarization in Bangla"
+  },
+  {
+    id: "sql-db-agent",
+    title: "Chat With SQL Database - LangChain SQL Agent",
+    category: "Agentic AI & RAG",
+    badge: "Autonomous SQL Agent",
+    summary: "Interactive Streamlit AI agent powered by LangChain SQL Toolkit and Groq models to inspect schemas and query SQLite & MySQL databases in plain English.",
+    description: "Connects seamlessly to an included SQLite database or live external MySQL servers via sidebar configuration. The autonomous LangChain SQL agent inspects relational schemas, generates safe SQL queries, executes them, and translates database results into natural conversational answers.",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    tags: ["Python", "LangChain SQL Toolkit", "Groq", "MySQL", "SQLite", "Streamlit"],
+    liveUrl: "https://github.com/nomanabdullah04/Gen-AI-Project-Chat-With-SQL-DB-With-Langchain-SQL-Toolkit-and-Agentype",
+    githubUrl: "https://github.com/nomanabdullah04/Gen-AI-Project-Chat-With-SQL-DB-With-Langchain-SQL-Toolkit-and-Agentype",
+    featured: true,
+    metrics: "Natural language to dynamic SQL execution on SQLite & MySQL"
+  },
+  {
+    id: "tavily-document-rag",
+    title: "Nexus Lab AI Assistant (Tavily Search + PDF RAG)",
+    category: "Agentic AI & RAG",
+    badge: "Hybrid RAG Chatbot",
+    summary: "Streaming conversational assistant combining private PDF document vector retrieval (FAISS + HuggingFace) with real-time Tavily web search.",
+    description: "Ingests and chunks PDF documents from a local research directory, embeds them with sentence-transformers/all-MiniLM-L6-v2, and indexes them in FAISS for semantic retrieval. Combines top document chunks with optional live Tavily web search and streams responses via Groq LLMs with session chat memory.",
+    image: "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+    tags: ["Python", "FAISS", "HuggingFace", "Tavily Search", "Groq", "RAG", "Streamlit"],
+    liveUrl: "https://github.com/nomanabdullah04/ChatBot-By-Tavily-and-Document",
+    githubUrl: "https://github.com/nomanabdullah04/ChatBot-By-Tavily-and-Document",
+    featured: true,
+    metrics: "Hybrid Vector RAG (FAISS) + Live Web Search (Tavily)"
+  },
+  {
+    id: "math-reasoning-agent",
+    title: "Bilingual Math Solver & Reasoning AI Agent",
+    category: "Agentic AI & RAG",
+    badge: "Tool-Calling Agent",
+    summary: "Bangla and English AI assistant equipped with calculator and Wikipedia tools for step-by-step mathematical reasoning and factual lookups.",
+    description: "Supports automatic or manual Bangla/English language selection in a Streamlit interface powered by Groq's openai/gpt-oss-120b model. Combines a deterministic calculator tool, Wikipedia API search (with Bangla Wikipedia support), and multi-step logical reasoning explanations.",
+    image: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80",
+    tags: ["Python", "AI Agents", "Tool Calling", "Groq", "Wikipedia API", "Bangla/English"],
+    liveUrl: "https://github.com/nomanabdullah04/Solved-your-math-problem-by-Agent",
+    githubUrl: "https://github.com/nomanabdullah04/Solved-your-math-problem-by-Agent",
+    featured: true,
+    metrics: "Bilingual step-by-step math & reasoning agent"
+  },
+  {
+    id: "langgraph-mcp-multiagent",
+    title: "LangGraph Multi-Agent & MCP Server Architecture",
+    category: "Agentic AI & RAG",
+    badge: "MCP & LangGraph",
+    summary: "Experimental multi-agent supervisor workflows in LangGraph and custom Model Context Protocol (MCP) server integrations for modular AI tool execution.",
+    description: "Implements stateful LangGraph agent graphs, hierarchical multi-agent supervisors coordinating researcher, analyst, and writer agents, plus Model Context Protocol (MCP) server connections for local math and weather tool orchestration and LangSmith/graph debugging.",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
+    tags: ["LangGraph", "MCP Server", "Multi-Agent", "Supervisor AI", "LangChain", "Groq"],
+    liveUrl: "https://github.com/nomanabdullah04/Implement-MCP-Server-AND-Basic-of-Dubagging",
+    githubUrl: "https://github.com/nomanabdullah04/Implement-MCP-Server-AND-Basic-of-Dubagging",
+    featured: true,
+    metrics: "Stateful LangGraph orchestration & MCP tool servers"
   },
   {
     id: "campus-nexus",
@@ -142,21 +228,7 @@ export const featuredProjects = [
     liveUrl: "https://coffee-or-tea.vercel.app",
     githubUrl: "https://github.com/nomanabdullah04/Coffee_Or_Tea",
     featured: true,
-    metrics: "100% interactive gamified flow on Vercel"
-  },
-  {
-    id: "generative-ai-llm",
-    title: "Generative AI with Large Language Models",
-    category: "AI & Deep Learning",
-    badge: "GenAI & LLMs",
-    summary: "Comprehensive implementation of generative AI architectures, transformer foundation models, prompt engineering, and LLM fine-tuning.",
-    description: "Explores transformer architectures, attention mechanisms, parameter-efficient fine-tuning (PEFT/LoRA), instruction tuning, RLHF alignment techniques, and evaluation benchmarks for next-generation generative language applications.",
-    image: "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-    tags: ["Python", "Generative AI", "LLMs", "Transformers", "PyTorch", "HuggingFace"],
-    liveUrl: "https://github.com/nomanabdullah04/Generative-AI-with-Large-Language-Models",
-    githubUrl: "https://github.com/nomanabdullah04/Generative-AI-with-Large-Language-Models",
-    featured: true,
-    metrics: "Transformer fine-tuning & LLM prompt workflows"
+    metrics: "Interactive gamified flow live on Vercel"
   },
   {
     id: "transformer-deep-learning",
@@ -173,18 +245,18 @@ export const featuredProjects = [
     metrics: "Self-attention & multi-head neural modeling"
   },
   {
-    id: "deep-learning-suite",
-    title: "End-to-End Deep Learning Architecture Suite (ANN & LSTM)",
+    id: "generative-ai-llm",
+    title: "Generative AI with Large Language Models",
     category: "AI & Deep Learning",
-    badge: "Neural Pipelines",
-    summary: "Comprehensive research framework implementing Artificial Neural Networks (ANN), CNNs, RNNs, LSTMs, and custom deep learning architectures.",
-    description: "Developed modular end-to-end deep learning pipelines covering ANN regression/classification, Bidirectional RNN architectures, attention mechanisms in RNN, LSTM sequential modeling, backpropagation optimization, and loss analysis.",
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-    tags: ["Python", "PyTorch", "TensorFlow", "ANN", "CNN", "RNN", "LSTM"],
-    liveUrl: "https://github.com/nomanabdullah04/End_To_End-DeepLearning-Project-by-ANN",
-    githubUrl: "https://github.com/nomanabdullah04/End_To_End-DeepLearning-Project-by-ANN",
-    featured: true,
-    metrics: "End-to-end neural network pipeline architecture"
+    badge: "GenAI & LLMs",
+    summary: "Comprehensive implementation of generative AI architectures, transformer foundation models, prompt engineering, and LLM fine-tuning.",
+    description: "Explores transformer architectures, attention mechanisms, parameter-efficient fine-tuning (PEFT/LoRA), instruction tuning, RLHF alignment techniques, and evaluation benchmarks for next-generation generative language applications.",
+    image: "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+    tags: ["Python", "Generative AI", "LLMs", "Transformers", "PyTorch", "HuggingFace"],
+    liveUrl: "https://github.com/nomanabdullah04/Generative-AI-with-Large-Language-Models",
+    githubUrl: "https://github.com/nomanabdullah04/Generative-AI-with-Large-Language-Models",
+    featured: false,
+    metrics: "Transformer fine-tuning & LLM prompt workflows"
   },
   {
     id: "mlops-pipeline",
@@ -197,7 +269,7 @@ export const featuredProjects = [
     tags: ["MLflow", "BentoML", "DVC", "Docker", "Python", "Model Serving"],
     liveUrl: "https://github.com/nomanabdullah04/MLFlow",
     githubUrl: "https://github.com/nomanabdullah04/MLFlow",
-    featured: true,
+    featured: false,
     metrics: "Reproducible pipelines & fast microservice serving"
   },
   {
@@ -229,20 +301,6 @@ export const featuredProjects = [
     metrics: "Active competitive programming on Codeforces"
   },
   {
-    id: "nlp-intelligence",
-    title: "Natural Language Processing (NLP) Engine",
-    category: "AI & Deep Learning",
-    badge: "NLP & Transformers",
-    summary: "Advanced NLP pipeline encompassing transformer embeddings, sentiment analysis, text classification, and tokenization techniques.",
-    description: "Engineered robust natural language processing pipelines using state-of-the-art tokenizers, TF-IDF vectorization, recurrent architectures, and text normalization algorithms for large-scale unstructured textual data.",
-    image: "https://images.unsplash.com/photo-1546776310-eef45dd6d63c?auto=format&fit=crop&w=800&q=80",
-    tags: ["Python", "NLP", "NLTK", "Transformers", "Text Processing", "Machine Learning"],
-    liveUrl: "https://github.com/nomanabdullah04/Natural-Language-Processing-NLP-",
-    githubUrl: "https://github.com/nomanabdullah04/Natural-Language-Processing-NLP-",
-    featured: false,
-    metrics: "Multitask semantic NLP accuracy"
-  },
-  {
     id: "network-security",
     title: "Network Security & Cyber Threat Analyzer",
     category: "Cyber Security",
@@ -255,78 +313,414 @@ export const featuredProjects = [
     githubUrl: "https://github.com/nomanabdullah04/Network-Security",
     featured: false,
     metrics: "Real-time socket threat detection"
-  },
-  {
-    id: "math-score-predictor",
-    title: "Student Math Score & Academic Performance Predictor",
-    category: "AI & Deep Learning",
-    badge: "Modular ML Pipeline",
-    summary: "Production-ready machine learning pipeline predicting student academic performance with modular data ingestion and model trainer.",
-    description: "Engineered complete end-to-end architecture with dedicated data ingestion, automated data transformation, hyperparameter-tuned model trainer evaluating multiple regression models, and web deployment pipeline.",
-    image: "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80",
-    tags: ["Python", "Machine Learning", "Scikit-Learn", "Data Pipeline", "Model Trainer"],
-    liveUrl: "https://github.com/nomanabdullah04/ML_Project_TestsYour_Math_Score",
-    githubUrl: "https://github.com/nomanabdullah04/ML_Project_TestsYour_Math_Score",
-    featured: false,
-    metrics: "Automated regression model evaluation pipeline"
-  },
-  {
-    id: "spam-classifier",
-    title: "Intelligent Spam Classifier & NLP Filter",
-    category: "AI & Deep Learning",
-    badge: "ML Classification",
-    summary: "High-precision NLP spam detection engine utilizing probabilistic classifiers and machine learning text mining.",
-    description: "Trained on thousands of SMS and email messages with TF-IDF / Bag of Words vectorization, Naive Bayes, Support Vector Machines, and ensemble decision algorithms to identify phishing and spam with near-zero false positive rate.",
-    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    tags: ["Python", "Scikit-Learn", "NLP", "Naive Bayes", "SVM"],
-    liveUrl: "https://github.com/nomanabdullah04/SpamClassifier",
-    githubUrl: "https://github.com/nomanabdullah04/SpamClassifier",
-    featured: false,
-    metrics: "98.7% Precision in Spam Identification"
-  },
-  {
-    id: "diabetes-prediction",
-    title: "Diagnostic Diabetes Prediction AI",
-    category: "AI & Deep Learning",
-    badge: "Healthcare ML",
-    summary: "Clinical machine learning predictive model assessing patient diagnostic indicators to forecast diabetes risk.",
-    description: "Analyzed clinical medical parameters (insulin, glucose curves, BMI, blood pressure) with feature scaling, hyperparameter optimization, and ensemble classification models to assist healthcare decision support.",
-    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
-    tags: ["Python", "Machine Learning", "Healthcare AI", "Scikit-Learn", "Data Analysis"],
-    liveUrl: "https://github.com/nomanabdullah04/Diabetes-Prediction",
-    githubUrl: "https://github.com/nomanabdullah04/Diabetes-Prediction",
-    featured: false,
-    metrics: "96.4% Clinical diagnostic accuracy"
-  },
-  {
-    id: "jhalm-student-organization",
-    title: "Jhalm Student Organization Web Portal",
-    category: "Full-Stack Web",
-    badge: "Community Platform",
-    summary: "Official web portal for বৃহত্তর ঝলম ছাত্র সংগঠন (Brihottor Jhalm Student Organization) connecting students and community events.",
-    description: "A community platform built with responsive modern web technologies to connect university students, publish organization news, coordinate community events, and preserve member registries.",
-    image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80",
-    tags: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Community Portal"],
-    liveUrl: "https://github.com/nomanabdullah04/jhalm-student-organization",
-    githubUrl: "https://github.com/nomanabdullah04/jhalm-student-organization",
-    featured: false,
-    metrics: "Student community engagement web portal"
   }
 ];
 
-// Complete list of all 29 public GitHub repositories from https://github.com/nomanabdullah04
+// Synced repository catalog from https://github.com/nomanabdullah04?tab=repositories
 export const allGithubRepositories = [
+  {
+    id: "langchain-and-huggingface",
+    name: "LangChain-and-Huggingface",
+    title: "LangChain & HuggingFace Integration Pipelines",
+    description: "Open-source HuggingFace inference models orchestrated through LangChain prompts, pipelines, and summarization workflows.",
+    htmlUrl: "https://github.com/nomanabdullah04/LangChain-and-Huggingface",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-12-05",
+    tags: ["LangChain", "HuggingFace", "LLMs"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "garbage-with-agenticai",
+    name: "Garbage-With-AgenticAI",
+    title: "Agentic AI Tooling & Workflow Sandbox",
+    description: "Hands-on experimentation with autonomous AI agents, tool routing, and multi-step execution loops in Python.",
+    htmlUrl: "https://github.com/nomanabdullah04/Garbage-With-AgenticAI",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-12-05",
+    tags: ["Agentic AI", "Python", "LLM Workflows"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "solved-your-math-problem-by-agent",
+    name: "Solved-your-math-problem-by-Agent",
+    title: "Bilingual Math Solver & Reasoning AI Agent",
+    description: "Streamlit agent in Bangla and English solving math problems, logic questions, and Wikipedia lookups via Groq LLMs and calculator tools.",
+    htmlUrl: "https://github.com/nomanabdullah04/Solved-your-math-problem-by-Agent",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-12-05",
+    tags: ["AI Agents", "Streamlit", "Groq", "Math Reasoning"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "end-to-end-bangla-summarizer",
+    name: "End-To-End-Text-Summarize-In-Bangla-form-YOUTUBE-OR-PORTAL",
+    title: "End-to-End Bangla YouTube & Web Portal Summarizer",
+    description: "Extracts YouTube transcripts or website article content and generates structured Bangla summaries via LangChain map-reduce chains and Groq.",
+    htmlUrl: "https://github.com/nomanabdullah04/End-To-End-Text-Summarize-In-Bangla-form-YOUTUBE-OR-PORTAL",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-12-04",
+    tags: ["LangChain", "Bangla NLP", "Streamlit", "Map-Reduce"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "chat-with-sql-db-agent",
+    name: "Gen-AI-Project-Chat-With-SQL-DB-With-Langchain-SQL-Toolkit-and-Agentype",
+    title: "Chat With SQL Database (LangChain SQL Toolkit & Agent)",
+    description: "Streamlit chatbot using Groq LLMs and a LangChain SQL agent to inspect schemas and run live queries across SQLite and MySQL databases.",
+    htmlUrl: "https://github.com/nomanabdullah04/Gen-AI-Project-Chat-With-SQL-DB-With-Langchain-SQL-Toolkit-and-Agentype",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-12-02",
+    tags: ["LangChain SQL", "MySQL", "SQLite", "Groq"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "search-engine-langchain-agents",
+    name: "-Search-Engine-With-Langchain-Tools-And-Agents",
+    title: "AI Search Engine with LangChain Tools & Agents",
+    description: "Autonomous search engine agent combining ArXiv, Wikipedia, DuckDuckGo search tools, and LangChain tool-calling agents.",
+    htmlUrl: "https://github.com/nomanabdullah04/-Search-Engine-With-Langchain-Tools-And-Agents",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-28",
+    tags: ["LangChain", "Search Agents", "Tools"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "search-information-pdf",
+    name: "Search-infromation-from-your-PDF-document",
+    title: "RAG Document Search & Query Engine",
+    description: "Interactive Streamlit RAG application for conversational querying and information extraction over local documents and databases.",
+    htmlUrl: "https://github.com/nomanabdullah04/Search-infromation-from-your-PDF-document",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-27",
+    tags: ["RAG", "LangChain", "PDF QA", "Streamlit"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "chatbot-tavily-document",
+    name: "ChatBot-By-Tavily-and-Document",
+    title: "Nexus Lab AI Assistant (Tavily + Document RAG)",
+    description: "Groq-powered Streamlit assistant performing FAISS vector retrieval over PDFs with HuggingFace embeddings alongside optional Tavily web search.",
+    htmlUrl: "https://github.com/nomanabdullah04/ChatBot-By-Tavily-and-Document",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-25",
+    tags: ["FAISS", "Tavily", "HuggingFace", "RAG"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "qa-chatbot",
+    name: "Q-A-ChatBot",
+    title: "Conversational Q&A LLM Chatbot",
+    description: "End-to-end Streamlit Q&A chatbot leveraging LangChain prompt templates and high-speed LLM inference.",
+    htmlUrl: "https://github.com/nomanabdullah04/Q-A-ChatBot",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-24",
+    tags: ["LangChain", "Q&A", "Streamlit", "Python"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "langgraph-chatbot",
+    name: "Basic-Implement-Chatbot-by-Langgraph",
+    title: "Stateful Chatbot Implementation with LangGraph",
+    description: "Graph-based conversational state machines with nodes, conditional edges, and persistent message memory using LangGraph.",
+    htmlUrl: "https://github.com/nomanabdullah04/Basic-Implement-Chatbot-by-Langgraph",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-23",
+    tags: ["LangGraph", "StateGraph", "Chatbots"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "single-and-multi-agent",
+    name: "Basic-of-Single-and-Multi-Agent-Implement",
+    title: "Single & Multi-Agent Supervisor Systems",
+    description: "LangChain & LangGraph notebooks implementing multi-agent collaboration and hierarchical supervisor orchestration across researcher, analyst, and writer agents.",
+    htmlUrl: "https://github.com/nomanabdullah04/Basic-of-Single-and-Multi-Agent-Implement",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-21",
+    tags: ["Multi-Agent", "Supervisor AI", "LangGraph"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "implement-mcp-server",
+    name: "Implement-MCP-Server-AND-Basic-of-Dubagging",
+    title: "MCP Server Implementation & Agent Debugging",
+    description: "Connecting LangGraph tool-calling agents to local Model Context Protocol (MCP) servers alongside debugging and state inspection workflows.",
+    htmlUrl: "https://github.com/nomanabdullah04/Implement-MCP-Server-AND-Basic-of-Dubagging",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-19",
+    tags: ["MCP Server", "LangGraph", "Debugging"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "langchain-v1-uv",
+    name: "Langchain-Version-V1-Updates-Basic-Implemant-by-UV",
+    title: "LangChain v1 Architecture with UV",
+    description: "Modern LangChain v1 implementation workflows managed with the fast UV Python package and environment manager.",
+    htmlUrl: "https://github.com/nomanabdullah04/Langchain-Version-V1-Updates-Basic-Implemant-by-UV",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-15",
+    tags: ["LangChain v1", "UV", "Python"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "cou-find-your-seat",
+    name: "CoU_Find_Your_Seat",
+    title: "CoU Find Your Seat - Admission Seat Finder",
+    description: "Bilingual (Bangla + English) web platform for Comilla University admission test candidates built with Django REST, React (Vite), TailwindCSS, and Pandas/OpenPyXL.",
+    htmlUrl: "https://github.com/nomanabdullah04/CoU_Find_Your_Seat",
+    homepage: "https://co-u-find-your-seat.vercel.app",
+    language: "JavaScript",
+    category: "Full-Stack Web",
+    updatedAt: "2026-11-13",
+    tags: ["React", "Django REST", "TailwindCSS", "Vercel"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "portfolio-repo",
+    name: "Pers_forlio",
+    title: "Nexus Cyber Portfolio Web Application",
+    description: "Interactive portfolio web application built with React, Vite, TailwindCSS, interactive neural canvas, and AI assistant.",
+    htmlUrl: "https://github.com/nomanabdullah04/Pers_forlio",
+    homepage: "https://pers-forlio.vercel.app",
+    language: "JavaScript",
+    category: "Full-Stack Web",
+    updatedAt: "2026-11-12",
+    tags: ["React.js", "Vite", "TailwindCSS", "Vercel"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "conv-qa-message-history",
+    name: "Building-Conversational-Q-A-Chatbot-With-Message-History",
+    title: "Conversational Q&A Chatbot with Message History",
+    description: "Multi-turn RAG and Q&A chatbot preserving session-aware chat history and history-aware document retrievers.",
+    htmlUrl: "https://github.com/nomanabdullah04/Building-Conversational-Q-A-Chatbot-With-Message-History",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-05",
+    tags: ["LangChain", "Message History", "RAG"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "chatbots-conv-history-1",
+    name: "Building-Chatbots-With-Conversation-History-Using-Langchain-",
+    title: "Stateful Memory Chatbots with LangChain",
+    description: "Implementing RunnableWithMessageHistory and token trimming pipelines for context-aware multi-turn conversations.",
+    htmlUrl: "https://github.com/nomanabdullah04/Building-Chatbots-With-Conversation-History-Using-Langchain-",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-04",
+    tags: ["LangChain", "Conversation Memory", "LCEL"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "lcel-prompt-stroutput",
+    name: "Building-LLM-Prompt-And-Stroutput-Chains-With-LCEL-Basic-",
+    title: "LLM Prompt & StrOutputParser Chains with LCEL",
+    description: "Composing modular LangChain Expression Language (LCEL) chains with ChatPromptTemplate and structured output parsers.",
+    htmlUrl: "https://github.com/nomanabdullah04/Building-LLM-Prompt-And-Stroutput-Chains-With-LCEL-Basic-",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-03",
+    tags: ["LCEL", "Prompt Engineering", "LangChain"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "free-openai-key-llm",
+    name: "FREE-OpenAI-Key-For-LLM",
+    title: "Open-Access LLM API & Inference Setup",
+    description: "Guides and integration setups for free-tier and open-source LLM API endpoints for experimentation and prototyping.",
+    htmlUrl: "https://github.com/nomanabdullah04/FREE-OpenAI-Key-For-LLM",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-03",
+    tags: ["LLMs", "OpenAI API", "Prototyping"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "build-genai-ollama-openai",
+    name: "Build-GenAI-By-Ollama-and-OpenAI",
+    title: "Local & Cloud GenAI Apps (Ollama + OpenAI)",
+    description: "Building hybrid Generative AI applications switching seamlessly between local Ollama models and cloud OpenAI endpoints.",
+    htmlUrl: "https://github.com/nomanabdullah04/Build-GenAI-By-Ollama-and-OpenAI",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-11-02",
+    tags: ["Ollama", "OpenAI", "GenAI"],
+    stars: 0,
+    forks: 0
+  },
   {
     id: "cou-dinex",
     name: "CoU-DineX",
     title: "CoU DineX - Smart Dining & Campus Delivery OS",
-    description: "The official smart campus dining, cafeteria food ordering, and smart logistics operating system engineered specifically for Comilla University (CoU). Built with Next.js 16, TypeScript, PostgreSQL (Neon), and Prisma.",
+    description: "The official smart campus dining, cafeteria food ordering, and smart logistics operating system engineered for Comilla University (CoU) with Next.js 16, TypeScript, PostgreSQL (Neon), and Prisma.",
     htmlUrl: "https://github.com/nomanabdullah04/CoU-DineX",
-    homepage: null,
+    homepage: "https://co-u-dine-x.vercel.app",
     language: "TypeScript",
     category: "Full-Stack Web",
-    updatedAt: "2026-10-09",
-    tags: ["Next.js 16", "TypeScript", "PostgreSQL", "Prisma", "TailwindCSS"],
+    updatedAt: "2026-11-02",
+    tags: ["Next.js 16", "TypeScript", "PostgreSQL", "Prisma", "Vercel"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "create-genai-ollama-openai",
+    name: "Create-GENAI-With-Ollama-and-Open-AI-Baisc-",
+    title: "GenAI Foundations with Ollama & OpenAI",
+    description: "Core patterns for local LLM inference using Ollama alongside OpenAI SDK workflows.",
+    htmlUrl: "https://github.com/nomanabdullah04/Create-GENAI-With-Ollama-and-Open-AI-Baisc-",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-10-30",
+    tags: ["Ollama", "OpenAI", "GenAI"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "langchain-data-ingestion-vectorstore",
+    name: "Basic-Of-Langchain-Data_Ingestion_Transform_Embedding_VectoreStore",
+    title: "LangChain Data Ingestion, Chunking & Vector Stores",
+    description: "Complete RAG ingestion pipeline: document loaders, recursive text splitters, vector embeddings, and FAISS/Chroma vector stores.",
+    htmlUrl: "https://github.com/nomanabdullah04/Basic-Of-Langchain-Data_Ingestion_Transform_Embedding_VectoreStore",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-10-29",
+    tags: ["RAG", "Embeddings", "VectorStore", "LangChain"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "create-ai-agents-langchain",
+    name: "Create-AI-Agents-By-Langchain-Basic",
+    title: "AI Agents Foundations with LangChain",
+    description: "Building autonomous tool-using agents with ReAct reasoning loops and custom Python tools in LangChain.",
+    htmlUrl: "https://github.com/nomanabdullah04/Create-AI-Agents-By-Langchain-Basic",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-10-24",
+    tags: ["AI Agents", "LangChain", "Tools"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "uv-package-manager-langchain",
+    name: "UV-package-Manager-in-LangChain",
+    title: "UV Package Manager for LangChain Projects",
+    description: "High-speed Python dependency resolution and project scaffolding for LangChain AI pipelines using UV.",
+    htmlUrl: "https://github.com/nomanabdullah04/UV-package-Manager-in-LangChain",
+    homepage: null,
+    language: "Python",
+    category: "MLOps & Cloud",
+    updatedAt: "2026-10-23",
+    tags: ["UV", "LangChain", "Python Tooling"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "chatbots-conv-history-2",
+    name: "Building-Chatbots-With-Conversation-History-Using-Langchain",
+    title: "Conversational History Pipelines in LangChain",
+    description: "Designing multi-turn chatbots with persistent context tracking and session memory storage.",
+    htmlUrl: "https://github.com/nomanabdullah04/Building-Chatbots-With-Conversation-History-Using-Langchain",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-10-20",
+    tags: ["LangChain", "Memory", "Chatbots"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "langchain-with-openai",
+    name: "LangchainWithOpenAI",
+    title: "LangChain Integration with OpenAI Models",
+    description: "Structured prompt engineering, chain composition, and OpenAI model orchestration notebooks.",
+    htmlUrl: "https://github.com/nomanabdullah04/LangchainWithOpenAI",
+    homepage: null,
+    language: "Jupyter Notebook",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-10-20",
+    tags: ["LangChain", "OpenAI", "Jupyter"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "langchain-end-to-end",
+    name: "LangChainEndToEndProject",
+    title: "LangChain End-to-End Application",
+    description: "Production-structured Python project integrating LangChain chains, environment configuration, and LLM workflows.",
+    htmlUrl: "https://github.com/nomanabdullah04/LangChainEndToEndProject",
+    homepage: null,
+    language: "Python",
+    category: "Agentic AI & RAG",
+    updatedAt: "2026-10-15",
+    tags: ["LangChain", "Python", "End-to-End"],
+    stars: 0,
+    forks: 0
+  },
+  {
+    id: "huggingface-hub-work",
+    name: "Haggingface",
+    title: "HuggingFace Transformers & Hub Experiments",
+    description: "Hands-on exploration of HuggingFace models, tokenizers, and open-weights NLP inference pipelines.",
+    htmlUrl: "https://github.com/nomanabdullah04/Haggingface",
+    homepage: null,
+    language: "Python",
+    category: "AI & Deep Learning",
+    updatedAt: "2026-10-11",
+    tags: ["HuggingFace", "Transformers", "NLP"],
     stars: 0,
     forks: 0
   },
@@ -340,7 +734,7 @@ export const allGithubRepositories = [
     language: "HTML / Python",
     category: "AI & Deep Learning",
     updatedAt: "2026-10-01",
-    tags: ["Generative AI", "LLMs", "Transformers", "Fine-Tuning", "PEFT/LoRA"],
+    tags: ["Generative AI", "LLMs", "Transformers", "PEFT/LoRA"],
     stars: 0,
     forks: 0
   },
@@ -354,7 +748,7 @@ export const allGithubRepositories = [
     language: "SQL",
     category: "Database & Systems",
     updatedAt: "2026-09-23",
-    tags: ["SQL", "PostgreSQL", "Relational Databases", "Complex Queries", "Schema Design"],
+    tags: ["SQL", "PostgreSQL", "Relational Databases", "Schema Design"],
     stars: 0,
     forks: 0
   },
@@ -368,7 +762,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "AI & Deep Learning",
     updatedAt: "2026-09-10",
-    tags: ["Transformers", "Self-Attention", "Multi-Head Attention", "Deep Learning"],
+    tags: ["Transformers", "Self-Attention", "Multi-Head Attention"],
     stars: 0,
     forks: 0
   },
@@ -382,7 +776,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "AI & Deep Learning",
     updatedAt: "2026-09-09",
-    tags: ["Seq2Seq", "Encoder-Decoder", "Attention Mechanism", "RNN"],
+    tags: ["Seq2Seq", "Encoder-Decoder", "Attention Mechanism"],
     stars: 0,
     forks: 0
   },
@@ -410,7 +804,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-09-09",
-    tags: ["LSTM", "Jupyter Notebook", "Deep Learning", "PyTorch"],
+    tags: ["LSTM", "Jupyter Notebook", "Deep Learning"],
     stars: 0,
     forks: 0
   },
@@ -424,7 +818,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-09-04",
-    tags: ["RNN", "BPTT", "Deep Learning", "Jupyter"],
+    tags: ["RNN", "BPTT", "Deep Learning"],
     stars: 0,
     forks: 0
   },
@@ -438,7 +832,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-09-03",
-    tags: ["ANN", "Deep Learning", "Backpropagation", "Neural Networks"],
+    tags: ["ANN", "Deep Learning", "Backpropagation"],
     stars: 0,
     forks: 0
   },
@@ -452,7 +846,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "AI & Deep Learning",
     updatedAt: "2026-08-30",
-    tags: ["LSTM", "GRU", "RNN", "Recurrent Comparison"],
+    tags: ["LSTM", "GRU", "RNN"],
     stars: 0,
     forks: 0
   },
@@ -460,13 +854,13 @@ export const allGithubRepositories = [
     id: "profile-repo",
     name: "nomanabdullah04",
     title: "GitHub Special Profile & Identity Hub",
-    description: "Special GitHub user profile repository featuring cyberpunk badges, live portfolio links, tech stacks, and dynamic stats.",
+    description: "Special GitHub user profile repository featuring live portfolio links, tech stacks, and dynamic highlights.",
     htmlUrl: "https://github.com/nomanabdullah04/nomanabdullah04",
     homepage: "https://nabdullah.vercel.app/",
     language: "Markdown",
     category: "Full-Stack Web",
     updatedAt: "2026-08-29",
-    tags: ["GitHub Profile", "Markdown", "Cyberpunk", "Personal Hub"],
+    tags: ["GitHub Profile", "Markdown", "Personal Hub"],
     stars: 0,
     forks: 0
   },
@@ -480,7 +874,7 @@ export const allGithubRepositories = [
     language: "JavaScript",
     category: "Full-Stack Web",
     updatedAt: "2026-08-28",
-    tags: ["React.js", "Vite", "JavaScript", "Web Audio API", "Vercel"],
+    tags: ["React.js", "Vite", "JavaScript", "Vercel"],
     stars: 0,
     forks: 0
   },
@@ -494,21 +888,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-08-16",
-    tags: ["Deep Learning", "Neural Nets", "Jupyter", "PyTorch"],
-    stars: 0,
-    forks: 0
-  },
-  {
-    id: "portfolio-repo",
-    name: "Pers_forlio",
-    title: "Nexus Cyber Portfolio Web Application",
-    description: "Modern portfolio application built with React, Vite, and interactive Cyberpunk canvas particle networks.",
-    htmlUrl: "https://github.com/nomanabdullah04/Pers_forlio",
-    homepage: "https://nabdullah.vercel.app/",
-    language: "JavaScript",
-    category: "Full-Stack Web",
-    updatedAt: "2026-08-15",
-    tags: ["React.js", "Vite", "TailwindCSS", "Canvas Animation", "Vercel"],
+    tags: ["Deep Learning", "Neural Nets", "Jupyter"],
     stars: 0,
     forks: 0
   },
@@ -522,7 +902,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-08-10",
-    tags: ["NLP", "NLTK", "TF-IDF", "Text Processing", "Jupyter"],
+    tags: ["NLP", "NLTK", "TF-IDF", "Text Processing"],
     stars: 0,
     forks: 0
   },
@@ -536,7 +916,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "AI & Deep Learning",
     updatedAt: "2026-08-08",
-    tags: ["NLP", "Scikit-Learn", "Naive Bayes", "Spam Detection"],
+    tags: ["NLP", "Scikit-Learn", "Naive Bayes"],
     stars: 0,
     forks: 0
   },
@@ -550,7 +930,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "MLOps & Cloud",
     updatedAt: "2026-08-07",
-    tags: ["BentoML", "Model Serving", "MLOps", "Microservices"],
+    tags: ["BentoML", "Model Serving", "MLOps"],
     stars: 0,
     forks: 0
   },
@@ -558,13 +938,13 @@ export const allGithubRepositories = [
     id: "dvc-repo",
     name: "Data-Version-Control",
     title: "DVC (Data Version Control) Pipelines",
-    description: "Reproducible dataset version control, tracking large datasets and models with Git without storing binaries in repositories.",
+    description: "Reproducible dataset version control, tracking large datasets and models with Git cleanly and efficiently.",
     htmlUrl: "https://github.com/nomanabdullah04/Data-Version-Control",
     homepage: null,
     language: "Python",
     category: "MLOps & Cloud",
     updatedAt: "2026-08-07",
-    tags: ["DVC", "Data Pipelines", "MLOps", "Reproducibility"],
+    tags: ["DVC", "Data Pipelines", "MLOps"],
     stars: 0,
     forks: 0
   },
@@ -578,7 +958,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "MLOps & Cloud",
     updatedAt: "2026-08-07",
-    tags: ["MLflow", "Experiment Tracking", "Model Registry", "MLOps"],
+    tags: ["MLflow", "Experiment Tracking", "MLOps"],
     stars: 0,
     forks: 0
   },
@@ -592,7 +972,7 @@ export const allGithubRepositories = [
     language: "JavaScript",
     category: "Full-Stack Web",
     updatedAt: "2026-08-06",
-    tags: ["React.js", "Node.js", "TailwindCSS", "Vercel", "REST API"],
+    tags: ["React.js", "Node.js", "TailwindCSS", "Vercel"],
     stars: 0,
     forks: 0
   },
@@ -606,7 +986,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "Cyber Security",
     updatedAt: "2026-07-28",
-    tags: ["Network Security", "Socket Programming", "Cyber Defense", "Python"],
+    tags: ["Network Security", "Socket Programming", "Python"],
     stars: 0,
     forks: 0
   },
@@ -620,7 +1000,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "AI & Deep Learning",
     updatedAt: "2026-07-28",
-    tags: ["Healthcare AI", "Scikit-Learn", "Classification", "Data Science"],
+    tags: ["Healthcare AI", "Scikit-Learn", "Classification"],
     stars: 0,
     forks: 0
   },
@@ -634,7 +1014,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-07-27",
-    tags: ["Machine Learning", "Algorithms", "Scikit-Learn", "Jupyter"],
+    tags: ["Machine Learning", "Algorithms", "Scikit-Learn"],
     stars: 0,
     forks: 0
   },
@@ -648,7 +1028,7 @@ export const allGithubRepositories = [
     language: "Python",
     category: "AI & Deep Learning",
     updatedAt: "2026-07-27",
-    tags: ["Python", "Data Pipeline", "Model Trainer", "Scikit-Learn"],
+    tags: ["Python", "Data Pipeline", "Scikit-Learn"],
     stars: 0,
     forks: 0
   },
@@ -662,7 +1042,7 @@ export const allGithubRepositories = [
     language: "Dockerfile",
     category: "MLOps & Cloud",
     updatedAt: "2026-07-23",
-    tags: ["Docker", "Containerization", "DevOps", "Microservices"],
+    tags: ["Docker", "Containerization", "DevOps"],
     stars: 1,
     forks: 0
   },
@@ -676,7 +1056,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-07-22",
-    tags: ["Machine Learning", "EDA", "Statistical Modeling", "Jupyter"],
+    tags: ["Machine Learning", "EDA", "Statistical Modeling"],
     stars: 0,
     forks: 0
   },
@@ -690,7 +1070,7 @@ export const allGithubRepositories = [
     language: "Jupyter Notebook",
     category: "AI & Deep Learning",
     updatedAt: "2026-05-27",
-    tags: ["Random Forest", "Ensemble", "Classification", "Data Science"],
+    tags: ["Random Forest", "Ensemble", "Classification"],
     stars: 0,
     forks: 0
   },
@@ -704,7 +1084,7 @@ export const allGithubRepositories = [
     language: "C++",
     category: "Competitive Programming",
     updatedAt: "2026-05-20",
-    tags: ["C++", "Codeforces", "Data Structures", "Algorithms", "Competitive Programming"],
+    tags: ["C++", "Codeforces", "Algorithms"],
     stars: 0,
     forks: 0
   },
@@ -718,7 +1098,7 @@ export const allGithubRepositories = [
     language: "HTML / CSS",
     category: "Full-Stack Web",
     updatedAt: "2026-03-05",
-    tags: ["HTML5", "CSS3", "JavaScript", "Student Organization"],
+    tags: ["HTML5", "CSS3", "JavaScript", "Community Portal"],
     stars: 0,
     forks: 0
   }
@@ -727,16 +1107,16 @@ export const allGithubRepositories = [
 export const experienceTimeline = [
   {
     period: "2024 - Present",
-    role: "AI & Deep Learning Architect | Full-Stack Software Engineer",
-    company: "Open-Source Innovation & Production Software (29 GitHub Repos)",
+    role: "AI, Agentic Systems & Deep Learning Architect | Full-Stack Software Engineer",
+    company: "Open-Source Innovation & Production Software (GitHub)",
     location: "Dhaka / Cumilla, Bangladesh",
-    description: "Architecting end-to-end machine learning pipelines, deep neural architectures, and full-stack campus platforms. Author of CoU DineX smart dining OS, CampusNexus accommodation platform, Coffee or Tea interactive experience, and reproducible MLOps workflows.",
+    description: "Architecting Agentic AI & RAG workflows, end-to-end machine learning pipelines, deep neural architectures, and live full-stack campus platforms including CoU DineX, CoU Find Your Seat, and CampusNexus.",
     highlights: [
-      "Engineered CoU DineX (Smart Dining & Campus Delivery OS) with Next.js 16, TypeScript, PostgreSQL (Neon), Prisma ORM, KDS, and courier logistics",
-      "Created CampusNexus accommodation platform and Coffee or Tea interactive web app, both deployed live to Vercel",
+      "Engineered and deployed CoU DineX (co-u-dine-x.vercel.app) with Next.js 16, TypeScript, PostgreSQL (Neon), Prisma ORM, KDS, and campus delivery logistics",
+      "Launched CoU Find Your Seat (co-u-find-your-seat.vercel.app), a bilingual Bangla/English admission seat finder powered by Django 5 REST, React Vite, and Pandas",
+      "Built production Agentic AI systems using LangChain, LangGraph multi-agent supervisors, MCP servers, FAISS PDF RAG, Tavily search, Bangla YouTube/web summarizers, and SQL database agents",
       "Authored deep neural architectures covering Transformers, Self-Attention, Bidirectional RNNs, Attention mechanisms in RNN, and LSTM/ANN pipelines",
-      "Designed automated MLOps pipelines with DVC for versioning, MLflow for experiment tracking, and BentoML/Docker for containerized serving",
-      "Actively maintaining 29 public GitHub repositories across AI/ML, Full-Stack, and Competitive Programming"
+      "Designed reproducible MLOps workflows with DVC, MLflow, BentoML, Docker, and UV tooling"
     ]
   },
   {
@@ -761,7 +1141,7 @@ export const experienceTimeline = [
     highlights: [
       "Department of Computer Science and Engineering (CSE), Batch 14",
       "Strong foundation in Algorithms, Object-Oriented Architecture, and Distributed Systems",
-      "Architect and lead developer of CoU DineX — the official smart dining and campus delivery logistics operating system for Comilla University"
+      "Creator of CoU DineX and CoU Find Your Seat serving the Comilla University student & admission ecosystem"
     ]
   }
 ];
@@ -769,11 +1149,11 @@ export const experienceTimeline = [
 export const chatbotKnowledge = {
   greetings: [
     "Hello! I am Nexus AI, the intelligent assistant for Abdullah Al Noman's portfolio. How can I assist you today?",
-    "Welcome! I can tell you all about Noman's 29 public GitHub repositories, his flagship CoU DineX campus dining OS, CampusNexus, deep neural architectures (Transformers, Attention, LSTM), MLOps pipelines, and contact details."
+    "Welcome! I can tell you all about Noman's Agentic AI & RAG projects (LangChain, LangGraph, MCP, Bangla Summarizer, SQL Agent), his live campus apps (CoU DineX, CoU Find Your Seat, CampusNexus), deep neural architectures, and MLOps pipelines."
   ],
   presetQuestions: [
-    "Tell me about CoU DineX & CampusNexus",
-    "What are Noman's top GitHub repositories?",
+    "Tell me about CoU DineX & CoU Find Your Seat",
+    "What Agentic AI, LangChain & MCP systems has he built?",
     "What AI, Deep Learning & Transformer projects has he built?",
     "How does Noman use MLOps & Docker?",
     "What is Noman's Codeforces & academic background?",

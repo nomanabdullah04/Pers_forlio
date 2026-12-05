@@ -541,7 +541,7 @@ export default function NeuralNetworkHero({ onOpenChat, onExploreProjects }) {
             </div>
 
             <p className="text-slate-300 text-sm sm:text-base lg:text-lg max-w-2xl leading-relaxed font-normal">
-              Specialized in developing intelligent deep learning neural architectures, scalable NLP pipelines, and production full-stack systems with an active passion for MLOps and cloud automation.
+              Specialized in developing Agentic AI systems (LangChain, LangGraph, MCP, RAG), deep learning neural architectures (Transformers, Self-Attention, RNN/LSTM), and production full-stack web platforms with MLOps automation.
             </p>
 
             <div className="p-3 sm:p-3.5 rounded-xl bg-slate-900/60 border border-slate-700/50 backdrop-blur-md max-w-xl flex items-center gap-3 text-xs sm:text-sm text-slate-300 italic">

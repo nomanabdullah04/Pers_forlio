@@ -25,7 +25,7 @@ export default function Footer() {
               <span className="text-white font-bold text-base">{personalInfo.name}</span>
             </div>
             <p className="text-xs text-slate-400 font-mono">
-              AI & Deep Learning Architect • 29 GitHub Repositories • Comilla University CSE
+              AI, Agentic Systems & Deep Learning Architect • Full-Stack Engineer • Comilla University CSE
             </p>
           </div>
 

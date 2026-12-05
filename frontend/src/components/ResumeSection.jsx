@@ -108,11 +108,11 @@ export default function ResumeSection() {
                   {/* Resume highlights */}
                   <div className="space-y-2.5">
                     {[
-                      'AI & Deep Learning Architecture',
-                      'Full-Stack Web Development (React, Next.js, Django)',
-                      'MLOps Pipeline Engineering (MLflow, DVC, BentoML)',
-                      'Academic Background — CSE, Comilla University',
-                      '29 Public GitHub Repositories & Projects'
+                      'Agentic AI & RAG Systems (LangChain, LangGraph, MCP)',
+                      'AI & Deep Learning Architecture (Transformers, RNN, LSTM)',
+                      'Full-Stack Web Development (Next.js, React, Django REST)',
+                      'MLOps Pipeline Engineering (MLflow, DVC, BentoML, Docker)',
+                      'Academic Background — CSE, Comilla University'
                     ].map((item, idx) => (
                       <div key={idx} className="flex items-center gap-2.5 text-sm text-slate-300">
                         <CheckCircle className="w-4 h-4 text-amber-400 flex-shrink-0" />

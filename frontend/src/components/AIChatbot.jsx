@@ -35,14 +35,31 @@ export default function AIChatbot({ isOpen, onClose, onToggle }) {
     const q = query.toLowerCase();
 
     if (q.match(/\b(hi|hello|hey|greetings|hola)\b/)) {
-      return `Hello! How can I help you explore Abdullah Al Noman's work? You can ask about his **flagship CoU DineX system**, **CampusNexus & Coffee or Tea**, his **Transformer & Deep Learning research**, his **29 GitHub repositories**, or **how to contact him**.`;
+      return `Hello! How can I help you explore Abdullah Al Noman's work? You can ask about his **CoU DineX & CoU Find Your Seat** campus apps, **Agentic AI (LangChain, LangGraph, MCP, RAG)** systems, his **Transformer & Deep Learning research**, or **how to contact him**.`;
     }
 
     if (q.includes('dinex') || q.includes('cou-dinex') || q.includes('dining') || q.includes('food') || q.includes('cafeteria')) {
       return `**CoU DineX** is Noman's flagship campus dining & smart delivery operating system engineered for Comilla University:
+• **Live App:** [co-u-dine-x.vercel.app](https://co-u-dine-x.vercel.app)
 • **Stack:** Next.js 16, TypeScript, PostgreSQL (Neon), Prisma ORM, TailwindCSS.
 • **Key Innovations:** Multi-channel ordering (Cafeteria Pickup with 4-digit OTP, Table QR Dining, Hall & Department delivery), Real-time Kitchen Display System (KDS), courier logistics with zero-privacy-leak GPS, Campus Food Radar, and an 18-section university admin command center!
 • **GitHub Repo:** [github.com/nomanabdullah04/CoU-DineX](https://github.com/nomanabdullah04/CoU-DineX)`;
+    }
+
+    if (q.includes('seat') || q.includes('admission') || q.includes('find your seat') || q.includes('cou_find')) {
+      return `**CoU Find Your Seat** is a bilingual (Bangla + English) mobile-first admission seat finder built for Comilla University candidates:
+• **Live App:** [co-u-find-your-seat.vercel.app](https://co-u-find-your-seat.vercel.app)
+• **GitHub Repo:** [github.com/nomanabdullah04/CoU_Find_Your_Seat](https://github.com/nomanabdullah04/CoU_Find_Your_Seat)
+• **Stack:** Django 5 + Django REST Framework + SimpleJWT backend, React (Vite) + TailwindCSS + react-i18next frontend, and Pandas/OpenPyXL Excel seat plan validation.`;
+    }
+
+    if (q.includes('agent') || q.includes('langchain') || q.includes('langgraph') || q.includes('mcp') || q.includes('rag') || q.includes('tavily') || q.includes('bangla') || q.includes('summarize')) {
+      return `Noman has built an extensive **Agentic AI, RAG & LLM** ecosystem on GitHub:
+• **SQL Database Agent:** Chat with SQLite/MySQL databases using LangChain SQL Toolkit & Groq ([Gen-AI-Project-Chat-With-SQL-DB](https://github.com/nomanabdullah04/Gen-AI-Project-Chat-With-SQL-DB-With-Langchain-SQL-Toolkit-and-Agentype)).
+• **Bangla YouTube & Portal Summarizer:** End-to-end map-reduce summarization in Bangla ([End-To-End-Text-Summarize-In-Bangla](https://github.com/nomanabdullah04/End-To-End-Text-Summarize-In-Bangla-form-YOUTUBE-OR-PORTAL)).
+• **Nexus Lab RAG Assistant:** PDF embeddings (FAISS + HuggingFace) & Tavily web search ([ChatBot-By-Tavily-and-Document](https://github.com/nomanabdullah04/ChatBot-By-Tavily-and-Document)).
+• **Math & Logic Agent:** Bilingual Bangla/English reasoning & Wikipedia/Calculator agent ([Solved-your-math-problem-by-Agent](https://github.com/nomanabdullah04/Solved-your-math-problem-by-Agent)).
+• **LangGraph & MCP:** Multi-Agent Supervisor architectures and Model Context Protocol (MCP) server tooling.`;
     }
 
     if (q.includes('campusnexus') || q.includes('campus nexus') || q.includes('rent') || q.includes('housing')) {
@@ -75,8 +92,9 @@ All code is open-source at [github.com/nomanabdullah04](https://github.com/noman
     }
 
     if (q.includes('repo') || q.includes('github') || q.includes('projects') || q.includes('portfolio')) {
-      return `Noman maintains **29 public repositories** on GitHub spanning:
-• **Flagship Full-Stack:** CoU DineX, CampusNexus, Coffee or Tea, Jhalm Student Organization.
+      return `Noman maintains an active open-source portfolio on GitHub spanning:
+• **Flagship Full-Stack:** CoU DineX (live), CoU Find Your Seat (live), CampusNexus (live), Coffee or Tea (live), Jhalm Student Organization.
+• **Agentic AI & RAG:** LangChain, LangGraph Multi-Agents, MCP Servers, SQL Database Agent, Bangla YouTube/Web Summarizer, Tavily + PDF FAISS RAG Chatbot, Math Reasoning Agent.
 • **AI & Deep Learning:** Transformers, Attention RNN, Bidirectional RNN, LSTM, ANN, GenAI with LLMs, NLP, SpamClassifier, Diabetes Prediction.
 • **MLOps & DevOps:** MLflow, DVC (Data Version Control), BentoML, Docker.
 • **Competitive Coding:** CODEFORCESS_p_Solved (C++).
@@ -120,8 +138,8 @@ Explore his complete GitHub profile at [github.com/nomanabdullah04](https://gith
       return `Abdullah Al Noman holds an academic background in **B.Sc. in Computer Science & Engineering (CSE)** at **Comilla University (CoU)**, Batch 14. He is the author of CoU DineX, the university's official smart dining and campus delivery operating system.`;
     }
 
-    return `Abdullah Al Noman is an AI/ML Architect and Full-Stack Software Engineer with 29 public repositories on GitHub. He builds deep learning transformers, Next.js campus platforms like CoU DineX, MLOps automation pipelines, and competitive C++ algorithms.
-Feel free to ask about his specific **GitHub repositories**, **CoU DineX**, **CampusNexus**, or **AI models**!`;
+    return `Abdullah Al Noman is an AI, Agentic Systems & Deep Learning Architect and Full-Stack Software Engineer on GitHub. He builds LangChain/LangGraph/MCP agents, RAG pipelines, deep learning transformers, Next.js & Django campus platforms like CoU DineX and CoU Find Your Seat, MLOps automation, and competitive C++ algorithms.
+Feel free to ask about his **Agentic AI systems**, **CoU DineX**, **CoU Find Your Seat**, **CampusNexus**, or **Deep Learning models**!`;
   };
 
   const handleSendMessage = async (textToSend) => {
