@@ -35,70 +35,165 @@ export const personalInfo = {
 
 export const skillCategories = [
   {
-    id: "ai-ml",
-    title: "Agentic AI, LLMs & Deep Learning",
-    description: "LangChain, LangGraph multi-agent orchestration, MCP servers, RAG pipelines, Transformer Self-Attention, Seq2Seq, Bidirectional RNN, LSTM/GRU, and NLP",
-    accent: "from-cyan-500/20 to-blue-500/20",
-    borderAccent: "group-hover:border-cyan-400/50",
-    glowColor: "#64FFDA",
-    badge: "TENSOR & AGENT CORE",
+    id: "data-retrieval",
+    stage: "01",
+    shortTitle: "Data & Retrieval",
+    title: "Data Ingestion, RAG & Relational Stores",
+    description: "Structuring raw documents, spreadsheets, and relational databases into high-recall vector indices and optimized SQL schemas.",
+    flowIO: {
+      input: "PDFs, YouTube Transcripts, Excel & SQL Schemas",
+      process: "Chunking, HuggingFace Embeddings & Query Optimization",
+      output: "FAISS Vector Indices & Relational Datasets"
+    },
+    badge: "INGESTION & RAG",
     skills: [
-      { name: "LangChain, LangGraph & MCP", level: 94, icon: "Sparkles", tier: "Expert", tags: ["LCEL", "Multi-Agent", "Supervisor", "MCP Server", "Groq / Ollama"] },
-      { name: "RAG & Vector Databases", level: 92, icon: "Database", tier: "Expert", tags: ["FAISS", "Embeddings", "HuggingFace", "PDF QA", "Tavily Search"] },
-      { name: "Deep Learning (PyTorch & TF)", level: 94, icon: "BrainCircuit", tier: "Expert", tags: ["ANN", "CNN", "RNN", "LSTM/GRU", "CUDA"] },
-      { name: "Transformers & Attention", level: 92, icon: "Sparkles", tier: "Expert", tags: ["Self-Attention", "Multi-Head", "Seq2Seq", "Encoder-Decoder"] },
-      { name: "Python", level: 96, icon: "Code2", tier: "Master", tags: ["NumPy", "Pandas", "Streamlit", "UV", "Async"] },
-      { name: "NLP & Scikit-Learn ML", level: 93, icon: "Cpu", tier: "Master", tags: ["NLTK", "TF-IDF", "SVM", "Random Forests", "Ensembles"] }
+      {
+        name: "RAG & Vector Databases",
+        icon: "Database",
+        appliedIn: "Tavily + Document RAG Chatbot, PDF Search",
+        tags: ["FAISS", "HuggingFace Embeddings", "Recursive Splitting", "Tavily Search"]
+      },
+      {
+        name: "PostgreSQL (Neon) & Prisma ORM",
+        icon: "Database",
+        appliedIn: "CoU DineX Campus OS",
+        tags: ["Schema Modeling", "Migrations", "Neon Serverless", "SQLite"]
+      },
+      {
+        name: "Advanced SQL & Query Design",
+        icon: "Database",
+        appliedIn: "SQL Database AI Agent, SQL Mastery",
+        tags: ["CTEs & Window Functions", "Indexing", "MySQL", "LangChain SQL Toolkit"]
+      },
+      {
+        name: "Pandas, NumPy & Data Wrangling",
+        icon: "Activity",
+        appliedIn: "CoU Find Your Seat, ML Pipelines",
+        tags: ["OpenPyXL", "Feature Scaling", "EDA", "Excel Validation"]
+      }
+    ]
+  },
+  {
+    id: "ai-ml",
+    stage: "02",
+    shortTitle: "Neural & Agent Core",
+    title: "Agentic AI, LLMs & Deep Learning",
+    description: "Engineering autonomous multi-agent workflows, Model Context Protocol (MCP) tools, and deep neural sequence architectures.",
+    flowIO: {
+      input: "Retrieved Context, User Prompts & Sequences",
+      process: "LangGraph State Routing, MCP Tools & Self-Attention",
+      output: "Grounded Reasoning, Summaries & Predictions"
+    },
+    badge: "AGENT & TENSOR CORE",
+    skills: [
+      {
+        name: "LangChain, LangGraph & MCP",
+        icon: "Sparkles",
+        appliedIn: "Multi-Agent Supervisor, MCP Server, SQL & Math Agents",
+        tags: ["LCEL", "StateGraph", "MCP Protocol", "Tool Calling", "Groq / Ollama"]
+      },
+      {
+        name: "Deep Learning (PyTorch & TensorFlow)",
+        icon: "BrainCircuit",
+        appliedIn: "ANN, LSTM, RNN & DeepLearning Suites",
+        tags: ["ANN", "CNN", "Bidirectional RNN", "LSTM / GRU", "CUDA"]
+      },
+      {
+        name: "Transformers & Self-Attention",
+        icon: "Sparkles",
+        appliedIn: "Transformer-By-Deep-Learning, Seq2Seq RNN",
+        tags: ["Multi-Head Attention", "Encoder-Decoder", "Positional Encoding"]
+      },
+      {
+        name: "NLP & Classical Machine Learning",
+        icon: "Cpu",
+        appliedIn: "Bangla Summarizer, SpamClassifier, Diabetes AI",
+        tags: ["Scikit-Learn", "NLTK", "TF-IDF", "Map-Reduce", "Ensembles"]
+      },
+      {
+        name: "Python Engineering",
+        icon: "Code2",
+        appliedIn: "All AI Agents, MLOps & Research Pipelines",
+        tags: ["Python 3.13", "UV Package Manager", "Async", "Modular OOP"]
+      }
     ]
   },
   {
     id: "mlops",
-    title: "MLOps & Cloud DevOps",
-    description: "Automated experiment tracking, dataset version control, microservice serving, containerization, and reproducible AI pipelines",
-    accent: "from-purple-500/20 to-pink-500/20",
-    borderAccent: "group-hover:border-purple-400/50",
-    glowColor: "#A855F7",
-    badge: "PIPELINE ENGINE",
+    stage: "03",
+    shortTitle: "MLOps & Serving",
+    title: "MLOps, Tracking & Cloud Deployment",
+    description: "Packaging models and agents into reproducible, version-controlled, containerized services with live experiment tracking.",
+    flowIO: {
+      input: "Trained Models, Datasets & Dockerfiles",
+      process: "MLflow Tracking, DVC Versioning & Container Builds",
+      output: "Reproducible Microservices & Edge Deployments"
+    },
+    badge: "PIPELINE & INFRA",
     skills: [
-      { name: "MLflow", level: 90, icon: "Activity", tier: "Expert", tags: ["Tracking", "Model Registry", "Metrics", "Artifacts"] },
-      { name: "DVC (Data Version Control)", level: 90, icon: "GitBranch", tier: "Expert", tags: ["Data Pipelines", "Remote Storage", "Reproducibility"] },
-      { name: "BentoML Model Serving", level: 86, icon: "Boxes", tier: "Advanced", tags: ["Containerization", "Microservices", "REST Inference"] },
-      { name: "Docker & Containerization", level: 88, icon: "Box", tier: "Advanced", tags: ["Dockerfile", "Compose", "Multi-stage Builds"] },
-      { name: "Git, GitHub & UV Tooling", level: 96, icon: "GitFork", tier: "Master", tags: ["Open-Source", "Branching", "CI/CD", "UV Package Manager"] },
-      { name: "Pandas & Data Wrangling", level: 93, icon: "Database", tier: "Master", tags: ["OpenPyXL", "Feature Scaling", "Imputation", "EDA"] }
+      {
+        name: "MLflow Experiment Tracking",
+        icon: "Activity",
+        appliedIn: "MLFlow Pipeline Lifecycle",
+        tags: ["Metric Logging", "Model Registry", "Artifacts"]
+      },
+      {
+        name: "DVC (Data Version Control)",
+        icon: "GitBranch",
+        appliedIn: "Data-Version-Control Pipelines",
+        tags: ["Dataset Versioning", "Pipeline Stages", "Reproducibility"]
+      },
+      {
+        name: "BentoML & Docker Serving",
+        icon: "Box",
+        appliedIn: "BentoML & Docker Multi-Stage Repos",
+        tags: ["Dockerfile", "Compose", "REST Inference", "Microservices"]
+      },
+      {
+        name: "Vercel, Git & Network Security",
+        icon: "Cloud",
+        appliedIn: "Live Campus Apps & Socket Threat Analyzer",
+        tags: ["Vercel Edge", "CI/CD", "Socket Programming", "Linux / Bash"]
+      }
     ]
   },
   {
     id: "fullstack",
-    title: "Full-Stack Web Development",
-    description: "Next.js 16 full-stack apps, React & Vite interfaces, Django 5 REST APIs, TypeScript, TailwindCSS, Prisma ORM, and Streamlit AI apps",
-    accent: "from-blue-500/20 to-cyan-500/20",
-    borderAccent: "group-hover:border-blue-400/50",
-    glowColor: "#00D2FF",
-    badge: "MODERN ARCHITECTURE",
+    stage: "04",
+    shortTitle: "Full-Stack & Algorithms",
+    title: "Production Web Interfaces & C++ Core",
+    description: "Delivering responsive, real-time web applications and algorithmic problem-solving foundations.",
+    flowIO: {
+      input: "API Endpoints, JWT Auth & Real-Time State",
+      process: "SSR/CSR Rendering, KDS & Algorithmic Optimization",
+      output: "Live Campus Platforms & Interactive AI Apps"
+    },
+    badge: "PRODUCT & ALGORITHMS",
     skills: [
-      { name: "Next.js 16 & React", level: 93, icon: "Atom", tier: "Master", tags: ["App Router", "SSR/SSG", "Server Actions", "Vite", "react-i18next"] },
-      { name: "TypeScript & JavaScript (ES6+)", level: 92, icon: "Code2", tier: "Expert", tags: ["Type Safety", "Async/Await", "DOM", "State"] },
-      { name: "Django 5 & Node.js APIs", level: 89, icon: "Server", tier: "Expert", tags: ["Django REST", "SimpleJWT", "REST APIs", "Middleware"] },
-      { name: "TailwindCSS & Modern UI", level: 95, icon: "Palette", tier: "Master", tags: ["Glassmorphism", "Responsive Grid", "Bilingual UI"] },
-      { name: "Prisma ORM & PostgreSQL (Neon)", level: 90, icon: "Database", tier: "Expert", tags: ["Schema Modeling", "Migrations", "Neon Cloud", "SQLite"] },
-      { name: "Streamlit AI Web Interfaces", level: 92, icon: "Terminal", tier: "Expert", tags: ["Streaming Chat", "SQL Agents", "RAG UI"] }
-    ]
-  },
-  {
-    id: "database-tools",
-    title: "Relational Databases, Cyber & C++",
-    description: "C++ competitive programming, advanced SQL schema architecture, network security, and cloud deployment",
-    accent: "from-emerald-500/20 to-cyan-500/20",
-    borderAccent: "group-hover:border-emerald-400/50",
-    glowColor: "#10B981",
-    badge: "CYBER & ALGORITHMS",
-    skills: [
-      { name: "C++ & Competitive Programming", level: 91, icon: "Cpu", tier: "Expert", tags: ["Codeforces", "Data Structures", "Graph Theory", "DP"] },
-      { name: "Advanced SQL & Database Design", level: 90, icon: "Database", tier: "Expert", tags: ["Indexing", "Query Optimization", "Joins", "LangChain SQL Toolkit"] },
-      { name: "Network Security & Sockets", level: 85, icon: "Lock", tier: "Advanced", tags: ["Sockets", "Threat Auditing", "Port Scanners"] },
-      { name: "Vercel & Cloud Hosting", level: 95, icon: "Cloud", tier: "Master", tags: ["Live Production Apps", "Edge Functions", "Zero-Config Deploy"] },
-      { name: "Linux & Shell Scripting", level: 88, icon: "Terminal", tier: "Advanced", tags: ["Bash", "Environment Config", "Process Management"] }
+      {
+        name: "Next.js 16, React & TypeScript",
+        icon: "Atom",
+        appliedIn: "CoU DineX, CoU Find Your Seat, CampusNexus",
+        tags: ["App Router", "Vite", "TailwindCSS", "react-i18next", "ES6+"]
+      },
+      {
+        name: "Django 5 REST & Node.js Backends",
+        icon: "Server",
+        appliedIn: "CoU Find Your Seat, CampusNexus",
+        tags: ["Django REST Framework", "SimpleJWT", "REST APIs", "Middleware"]
+      },
+      {
+        name: "Streamlit Interactive AI Interfaces",
+        icon: "Terminal",
+        appliedIn: "Bangla Summarizer, SQL Agent, Math Agent, RAG Chat",
+        tags: ["Streaming Responses", "Session Memory", "Agent Controls"]
+      },
+      {
+        name: "C++ & Competitive Programming",
+        icon: "Cpu",
+        appliedIn: "Codeforces (@nomanabdullah04)",
+        tags: ["Graph Theory", "Dynamic Programming", "Data Structures", "STL"]
+      }
     ]
   }
 ];
