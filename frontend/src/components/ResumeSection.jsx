@@ -12,7 +12,8 @@ import {
   ArrowUpRight,
   X,
   Maximize2,
-  Minimize2
+  Minimize2,
+  BookOpen
 } from 'lucide-react';
 
 export default function ResumeSection() {
@@ -183,6 +184,18 @@ export default function ResumeSection() {
                     <ExternalLink className="w-3.5 h-3.5" />
                     <span>Open in New Tab</span>
                   </button>
+
+                  {/* ResearchPaper Tracker Direct Link */}
+                  <a
+                    href={personalInfo.researchTrackerUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-950/60 border border-emerald-500/30 text-emerald-300 hover:text-white hover:border-emerald-400/60 font-mono text-xs transition-all"
+                  >
+                    <BookOpen className="w-3.5 h-3.5 text-emerald-400" />
+                    <span>Live Literature Review Tracker</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 text-emerald-400" />
+                  </a>
 
                   {/* Hiring CTA */}
                   <div className="p-4 rounded-xl bg-amber-950/40 border border-amber-400/20 text-center space-y-2">

@@ -35,7 +35,13 @@ export default function AIChatbot({ isOpen, onClose, onToggle }) {
     const q = query.toLowerCase();
 
     if (q.match(/\b(hi|hello|hey|greetings|hola)\b/)) {
-      return `Hello! How can I help you explore Abdullah Al Noman's work? You can ask about his **CoU DineX & CoU Find Your Seat** campus apps, **Agentic AI (LangChain, LangGraph, MCP, RAG)** systems, his **Transformer & Deep Learning research**, or **how to contact him**.`;
+      return `Hello! How can I help you explore Abdullah Al Noman's work? You can ask about his **ResearchPaper Tracker**, **CoU DineX & CoU Find Your Seat** campus apps, **Agentic AI (LangChain, LangGraph, MCP, RAG)** systems, his **Transformer & Deep Learning research**, or **how to contact him**.`;
+    }
+
+    if (q.includes('research') || q.includes('paper') || q.includes('literature') || q.includes('tracker')) {
+      return `**ResearchPaper Tracker (Literature Review Tracker)** is Noman's dedicated academic research workflow web app:
+• **Live App:** [researchtrabynoman.vercel.app](https://researchtrabynoman.vercel.app/)
+• Built for organizing academic literature reviews, tracking paper reading progress, capturing notes, and managing structured research workflows in Computer Science & Engineering.`;
     }
 
     if (q.includes('dinex') || q.includes('cou-dinex') || q.includes('dining') || q.includes('food') || q.includes('cafeteria')) {

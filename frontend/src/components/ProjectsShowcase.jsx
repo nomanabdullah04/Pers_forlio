@@ -1,5 +1,5 @@
 import React, { useState, useRef, useCallback } from 'react';
-import { featuredProjects, allGithubRepositories } from '../data/portfolioData';
+import { featuredProjects, allGithubRepositories, personalInfo } from '../data/portfolioData';
 import ProjectModal from './ProjectModal';
 import { 
   FolderGit2, 
@@ -12,7 +12,9 @@ import {
   Star,
   Code2,
   Calendar,
-  Layers
+  Layers,
+  BookOpen,
+  ArrowUpRight
 } from 'lucide-react';
 
 // 3D Tilt Card wrapper component
@@ -239,6 +241,39 @@ export default function ProjectsShowcase() {
               </div>
             )}
           </div>
+        </div>
+
+        {/* Live Academic & Literature Review Hub Spotlight */}
+        <div className="mb-10 p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-[#141208]/95 via-[#111612]/90 to-[#141208]/95 border border-emerald-500/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-xl">
+          <div className="flex items-start gap-4">
+            <div className="w-11 h-11 rounded-xl bg-emerald-950/80 border border-emerald-400/40 flex items-center justify-center text-emerald-400 flex-shrink-0">
+              <BookOpen className="w-5 h-5" />
+            </div>
+            <div className="space-y-1">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-500/30">
+                  LIVE RESEARCH TOOL
+                </span>
+                <span className="text-xs font-mono text-stone-400">Literature Review &amp; Paper Tracking</span>
+              </div>
+              <h3 className="text-base sm:text-lg font-bold text-white">
+                ResearchPaper Tracker — Literature Review Tracker
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-400 max-w-2xl">
+                Dedicated research workflow platform built to track academic papers, literature reviews, structured notes, and reading progress.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href={personalInfo.researchTrackerUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="px-4 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/40 hover:border-emerald-300 text-emerald-300 hover:text-white font-mono text-xs font-semibold flex items-center gap-2 transition-all flex-shrink-0"
+          >
+            <span>Open ResearchPaper Tracker</span>
+            <ArrowUpRight className="w-4 h-4" />
+          </a>
         </div>
 
         {/* View Mode 1: FEATURED SPOTLIGHT CARDS */}

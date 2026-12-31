@@ -23,6 +23,7 @@ export const personalInfo = {
   instagram: "https://www.instagram.com/nom_an041?igsh=YXE1eDlmajdpZWJj",
   codeforces: "https://codeforces.com/profile/nomanabdullah04",
   portfolioUrl: "https://pers-forlio.vercel.app/",
+  researchTrackerUrl: "https://researchtrabynoman.vercel.app/",
   avatar: "https://avatars.githubusercontent.com/u/170800597?v=4",
   gmailComposeUrl: "https://mail.google.com/mail/?view=cm&fs=1&to=abdullahcse.cou14@gmail.com&su=Inquiry%20from%20Portfolio",
   stats: [
@@ -199,6 +200,20 @@ export const skillCategories = [
 ];
 
 export const featuredProjects = [
+  {
+    id: "research-paper-tracker",
+    title: "ResearchPaper Tracker - Literature Review Tracker",
+    category: "Full-Stack Web",
+    badge: "Live Research Hub",
+    summary: "A dedicated academic literature review and research paper tracking web platform built for organizing papers, reading progress, insights, and citations.",
+    description: "ResearchPaper Tracker (Literature Review Tracker) is a streamlined web application built for Computer Science & AI research workflows at Comilla University. It helps organize academic literature reviews, track paper reading stages, store structured research notes, and manage Google-authenticated personal reading pipelines in one clean editorial interface.",
+    image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80",
+    tags: ["React", "Research Workflow", "Literature Review", "Google Auth", "Vercel"],
+    liveUrl: "https://researchtrabynoman.vercel.app/",
+    githubUrl: "https://researchtrabynoman.vercel.app/",
+    featured: true,
+    metrics: "Live on Vercel · Academic Literature Review & Paper Tracker"
+  },
   {
     id: "cou-dinex",
     title: "CoU DineX - Smart Campus Dining & Logistics OS",
@@ -1208,6 +1223,7 @@ export const experienceTimeline = [
     description: "Architecting Agentic AI & RAG workflows, end-to-end machine learning pipelines, deep neural architectures, and live full-stack campus platforms including CoU DineX, CoU Find Your Seat, and CampusNexus.",
     highlights: [
       "Engineered and deployed CoU DineX (co-u-dine-x.vercel.app) with Next.js 16, TypeScript, PostgreSQL (Neon), Prisma ORM, KDS, and campus delivery logistics",
+      "Built and launched ResearchPaper Tracker (researchtrabynoman.vercel.app), an academic Literature Review & Paper Tracking web platform",
       "Launched CoU Find Your Seat (co-u-find-your-seat.vercel.app), a bilingual Bangla/English admission seat finder powered by Django 5 REST, React Vite, and Pandas",
       "Built production Agentic AI systems using LangChain, LangGraph multi-agent supervisors, MCP servers, FAISS PDF RAG, Tavily search, Bangla YouTube/web summarizers, and SQL database agents",
       "Authored deep neural architectures covering Transformers, Self-Attention, Bidirectional RNNs, Attention mechanisms in RNN, and LSTM/ANN pipelines",
@@ -1247,11 +1263,11 @@ export const chatbotKnowledge = {
     "Welcome! I can tell you all about Noman's Agentic AI & RAG projects (LangChain, LangGraph, MCP, Bangla Summarizer, SQL Agent), his live campus apps (CoU DineX, CoU Find Your Seat, CampusNexus), deep neural architectures, and MLOps pipelines."
   ],
   presetQuestions: [
+    "Tell me about ResearchPaper Tracker",
     "Tell me about CoU DineX & CoU Find Your Seat",
     "What Agentic AI, LangChain & MCP systems has he built?",
     "What AI, Deep Learning & Transformer projects has he built?",
     "How does Noman use MLOps & Docker?",
-    "What is Noman's Codeforces & academic background?",
     "How can I contact or hire Noman?"
   ]
 };

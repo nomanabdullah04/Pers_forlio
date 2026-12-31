@@ -12,7 +12,9 @@ import {
   Code2, 
   Layers, 
   Zap, 
-  ChevronDown 
+  ChevronDown,
+  BookOpen,
+  ArrowUpRight
 } from 'lucide-react';
 
 const iconMap = {
@@ -622,6 +624,17 @@ export default function NeuralNetworkHero({ onOpenChat, onExploreProjects }) {
                 title="Open in Gmail"
               >
                 <span>Gmail Me</span>
+              </a>
+              <a
+                href={personalInfo.researchTrackerUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-950/70 border border-emerald-400/35 text-emerald-300 hover:text-white hover:border-emerald-300 text-xs font-mono flex items-center gap-1.5 transition-all"
+                title="Open ResearchPaper Tracker (Literature Review Tracker)"
+              >
+                <BookOpen className="w-3.5 h-3.5 text-emerald-400" />
+                <span>ResearchPaper Tracker</span>
+                <ArrowUpRight className="w-3 h-3 text-emerald-400" />
               </a>
             </div>
           </div>
